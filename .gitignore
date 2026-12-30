@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+enwik8
+enwik8.zip
+*.pt
+*.pth
